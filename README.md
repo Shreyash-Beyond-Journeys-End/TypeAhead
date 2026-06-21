@@ -4,8 +4,9 @@ TypeAhead is a lightning-fast, highly scalable search suggestion system built to
 
 This project was built to satisfy the **Search Typeahead System Assignment** requirements, demonstrating advanced backend data-system design, distributed caching, and optimized database reads/writes.
 
-![Frontend Preview](<img width="1331" height="929" alt="Screenshot from 2026-06-21 22-50-31" src="https://github.com/user-attachments/assets/33f2ae8d-f469-40d6-becd-26d320553e79" />
-)
+<img width="1331" height="929" alt="Screenshot from 2026-06-21 22-50-31" src="https://github.com/user-attachments/assets/a52a290a-170c-450e-abbd-27638991f7a4" />
+
+
 
 ## 🚀 Features & Architecture Overview
 
