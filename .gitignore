@@ -24,7 +24,6 @@ dist-ssr/
 # Datasets
 Backend/data/*.txt
 Backend/data/*.csv
-Backend/data/*.zip
 
 # IDEs
 .idea/
