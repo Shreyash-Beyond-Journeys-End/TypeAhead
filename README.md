@@ -7,6 +7,12 @@ This project was built to satisfy the **Search Typeahead System Assignment** req
 <img width="1331" height="929" alt="Screenshot from 2026-06-21 22-50-31" src="https://github.com/user-attachments/assets/a52a290a-170c-450e-abbd-27638991f7a4" />
 
 
+---
+## 👑 Architecture Diagram:
+
+<img width="555" height="712" alt="arch" src="https://github.com/user-attachments/assets/8a22eb47-8807-4421-9b99-cec22fd0eb44" />
+
+---
 
 ## 🚀 Features & Architecture Overview
 
